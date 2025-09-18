@@ -1,0 +1,7 @@
+import ForgotPasswordScreen from "./components/ForgotPasswordScreen";
+
+<Stack.Navigator initialRouteName="Home">
+  <Stack.Screen name="Home" component={Home} />
+  <Stack.Screen name="ForgotPassword" component={ForgotPasswordScreen} />
+  <Stack.Screen name="ResetPassword" component={ResetPasswordScreen} />
+</Stack.Navigator>

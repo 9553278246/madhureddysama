@@ -1,0 +1,7 @@
+{
+  "expo": {
+    "scheme": "myapp",
+    "platforms": ["ios", "android", "web"],
+    "deepLinks": true
+  }
+}
